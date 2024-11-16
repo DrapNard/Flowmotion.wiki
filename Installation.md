@@ -1,5 +1,8 @@
 # prerequisites
 
+***
 
-# Package Manager
-## npm
+# Installation
+## Package Manager
+### npm
+`npm install flowmotion`
